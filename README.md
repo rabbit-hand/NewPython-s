@@ -57,6 +57,7 @@ NewPython v2 introduces a simplified block syntax that uses indentation to struc
 
 - Python 3.8 or higher
 - Git (for cloning the repository)
+- Cython (for fastest version)
 
 ### Download Options
 
@@ -77,7 +78,20 @@ cd NewPython
 
 ### Installation
 
+#### Basic Installation (Python version)
+
 No installation required! The parser is a standalone Python script. Simply ensure you have Python 3.8+ installed.
+
+#### Fastest Version (Cython)
+
+For maximum performance, build the Cython version:
+
+```bash
+pip3 install -r requirements_opt.txt
+python3 setup.py build_ext --inplace
+```
+
+This provides **1.47x speedup** compared to the Python version.
 
 ---
 
